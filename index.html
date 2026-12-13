@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#073 Web Automation Lab — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Automation lab logo"><rect x="8" y="12" width="48" height="40" fill="none" stroke="#7ee2a0" stroke-width="3"/><path d="M16 26l8 6-8 6M30 40h14" stroke="#7ee2a0" stroke-width="4" fill="none"/></svg>
+<div><div class="kicker">#073 · Intermediate</div><h1>Web Automation Lab</h1><div>Build test steps, run them, read the log.</div></div></header>
+<main>
+<p class="note"><strong>SIMULATION:</strong> steps run against the built-in mock shop on this page only. This lab does <strong>not</strong> automate any real website, browser or third-party service — it teaches the shape of tools like Selenium/Playwright safely offline.</p>
+<div class="grid">
+<section class="panel"><h2>1 · Build steps</h2>
+<label for="presetSel">Preset scenario</label>
+<select id="presetSel"><option value="">— choose a preset —</option>
+<option value="login">Login success</option><option value="loginFail">Login failure message</option><option value="cart">Add to cart &amp; check total</option></select>
+<button id="loadPreset" class="alt">Load preset</button>
+<label for="actionSel">Action</label>
+<select id="actionSel"><option value="goto">Go to page</option><option value="click">Click element</option>
+<option value="type">Type into field</option><option value="assertText">Assert page contains text</option>
+<option value="assertExists">Assert element exists</option><option value="wait">Wait (simulated)</option></select>
+<label for="targetSel">Target</label><select id="targetSel"></select>
+<label for="valueInput">Value / text (for Type and Assert-text)</label><input id="valueInput" placeholder="e.g. demo">
+<div class="err" id="error" role="alert"></div>
+<button id="addStep">Add step</button><button id="clearSteps" class="alt">Clear steps</button>
+<div id="stepList" style="margin-top:12px"><p class="empty">No steps yet. Load a preset or add your own.</p></div>
+<button id="runBtn"><svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true" style="vertical-align:-1px"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg> Run automation</button>
+<p id="summary" role="status"></p>
+<h2 style="margin-top:20px">Run log</h2><div id="log">Idle. Press Run and each step logs PASS or FAIL here.</div>
+</section>
+<section class="panel"><h2>2 · Mock site under test</h2>
+<p class="empty">Demo account — username <strong>demo</strong>, password <strong>demo123</strong> (mock only).</p>
+<div class="mock" id="mock"></div>
+</section></div></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>

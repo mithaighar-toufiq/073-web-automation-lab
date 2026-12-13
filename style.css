@@ -1,0 +1,22 @@
+
+*{box-sizing:border-box}body{margin:0;background:#0b100d;color:#d7e8d0;font-family:Consolas,'Courier New',monospace}
+header{padding:18px 5vw;display:flex;gap:16px;align-items:center;border-bottom:2px solid #2f7d4f}
+.logo{width:54px;height:54px}h1{margin:0;font-size:clamp(23px,5vw,38px);color:#7ee2a0}
+.kicker{letter-spacing:.22em;font-size:12px;text-transform:uppercase;color:#6f9a7d}
+main{max-width:1200px;margin:auto;padding:20px 5vw 40px}
+.note{border:1px solid #d9a441;color:#f2d492;padding:12px 16px;background:#1a1608}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.panel{border:1px solid #2f7d4f;background:#0f1712;padding:16px}h2{margin-top:0;color:#7ee2a0;font-size:18px}
+label{display:block;font-size:13px;margin-top:10px;color:#9fc7ab}select,input{width:100%;padding:9px;background:#08100b;border:1px solid #2f7d4f;color:#d7e8d0;font-family:inherit}
+button{background:#2f7d4f;color:#fff;border:0;padding:10px 16px;font-family:inherit;font-weight:700;cursor:pointer;margin:10px 6px 0 0}
+button.alt{background:transparent;border:1px solid #2f7d4f;color:#7ee2a0}button.small{padding:3px 8px;margin:0 3px}
+button:disabled{opacity:.45;cursor:wait}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #f2d492;outline-offset:2px}
+.err{color:#ff9a8a;min-height:20px}.empty{color:#6f9a7d;font-style:italic}
+.step{border-left:3px solid #2f7d4f;padding:7px 10px;margin:7px 0;background:#0b130e}
+#log{background:#050805;border:1px solid #23402e;padding:12px;min-height:150px;white-space:pre-wrap;font-size:14px}
+.pass{color:#7ee2a0}.fail{color:#ff9a8a}
+.mock{background:#f4f1e8;color:#222;border-radius:8px;padding:16px;font-family:Arial,sans-serif;min-height:260px}
+.mock .bar{background:#23402e;color:#fff;padding:8px 12px;border-radius:6px;margin:-16px -16px 14px;display:flex;justify-content:space-between}
+.mock button{background:#23402e;margin:6px 4px 0 0}.mock input{background:#fff;color:#222;border:1px solid #999}
+.mock .price{font-weight:700}.mock .msg{padding:9px;border-radius:6px;margin:10px 0}.mock .ok{background:#dcefe0}.mock .bad{background:#f6dcd6}
+footer{text-align:center;padding:18px;border-top:2px solid #2f7d4f;color:#9fc7ab}
